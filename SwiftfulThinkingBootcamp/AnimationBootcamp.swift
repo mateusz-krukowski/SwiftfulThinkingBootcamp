@@ -17,9 +17,7 @@ struct AnimationBootcamp: View {
             
             Button("Button") {
                 withAnimation(Animation
-                    .default
-                    .repeatForever(autoreverses: true)
-                ) {
+                    .default) {
                     isAnimated.toggle()
                 }
                 
